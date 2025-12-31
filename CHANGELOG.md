@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.7](https://github.com/CommanderStorm/mdbook-mermaid-ssr/compare/v0.0.6...v0.0.7) - 2025-12-31
+
+### Fixed
+
+- *(ci)* formatting of spaces after the version in security policy ([#28](https://github.com/CommanderStorm/mdbook-mermaid-ssr/pull/28))
+
+### Other
+
+- *(deps)* bump mermaid from 11.4.1 to 11.12.2 in the npm-dependencies group ([#9](https://github.com/CommanderStorm/mdbook-mermaid-ssr/pull/9))
+- add a security policy ([#27](https://github.com/CommanderStorm/mdbook-mermaid-ssr/pull/27))
+- pin more dependencys ([#26](https://github.com/CommanderStorm/mdbook-mermaid-ssr/pull/26))
+
 ## [0.0.6](https://github.com/CommanderStorm/mdbook-mermaid-ssr/compare/v0.0.5...v0.0.6) - 2025-12-31
 
 ### Added
